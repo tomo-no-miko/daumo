@@ -1,0 +1,2 @@
+# daumo
+Đậu Mơ lab
