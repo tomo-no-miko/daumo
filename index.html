@@ -1,8 +1,37 @@
 <!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Đậu Mơ lab</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fffaf0;color:#30291f;font-family:ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif}main{width:min(1040px,91%);margin:auto;padding:clamp(28px,6vh,70px) 0 24px}header{text-align:center;margin-bottom:36px}h1{margin:0;display:flex;align-items:center;justify-content:center;font-size:clamp(38px,5vw,64px);font-weight:950;letter-spacing:-.055em;gap:.19em}.logo{width:1.78em;aspect-ratio:1;display:block;flex:none}.logo img{display:block;width:100%;height:100%;object-fit:contain}i{font-style:normal;color:#ed693e}p{margin:8px 0 0;color:#756958;font-weight:500;font-size:17px}section{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}a{color:inherit;text-decoration:none;border:2px solid;border-radius:24px;background:#fffefa;overflow:hidden;box-shadow:0 4px #30291f;transition:.16s;text-align:center;position:relative}a:hover,a:focus-visible{transform:translateY(-4px);box-shadow:0 8px #30291f}a:active{transform:translateY(2px);box-shadow:none}article{background-color:var(--c);background-image:radial-gradient(#50350b14 1px,transparent 1px);background-size:14px 14px;display:grid;place-items:center;height:clamp(150px,19vh,198px);border-bottom:2px solid}article svg{height:100%;max-width:100%;width:216px;overflow:visible}svg{fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}aside{position:absolute;top:14px;right:14px;border-radius:50%;border:1.7px solid;width:32px;height:32px;display:grid;place-items:center;background:#fffcf4}aside svg{width:16px;stroke-width:2.5}a:hover aside{background:#30291f;color:white}h2{font-size:clamp(17px,1.57vw,22px);margin:0;font-weight:800;letter-spacing:-.035em}div{padding:16px 4px 18px;display:grid;align-content:center;min-height:92px}small{font-size:14px;color:#786957;margin-top:5px}footer{text-align:center;color:#8a7a64;font-size:13px;margin-top:36px;letter-spacing:.04em}
-@media(max-width:850px){section{grid-template-columns:1fr 1fr;gap:18px}article svg{width:180px}}
-@media(max-width:540px){main{width:93%}section{gap:16px 12px}header{margin-bottom:23px}p{font-size:14px}a{border-radius:18px;box-shadow:0 3px}article{height:116px}article svg{width:134px}aside{top:7px;right:7px;width:22px;height:22px}aside svg{width:12px}div{padding:10px 5px;min-height:80px}h2{font-size:16px;line-height:1.25;text-wrap:balance}small{font-size:12px;text-wrap:balance}footer{margin-top:26px}}
+main{height:100vh;height:100dvh;max-height:1040px;display:grid;grid-template-rows:auto 1fr auto;gap:clamp(12px,3vh,34px);padding:clamp(8px,3vh,38px) 0 clamp(6px,2vh,22px)}
+body{min-height:100vh;min-height:100dvh;display:grid;align-items:center}
+header,footer{margin:0}
+h1{font-size:min(5vw,6.8vh,64px)}
+p{margin:2px 0 0;font-size:clamp(14px,2vh,17px)}
+section{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:clamp(12px,2.6vh,24px) clamp(12px,2vw,24px)}
+a{display:grid;grid-template-rows:minmax(42px,1fr) auto;min-height:min-content}
+article{height:auto;position:relative}
+article svg{position:absolute;inset:0;margin:auto;width:100%;height:100%;max-width:260px}
+div{min-height:clamp(62px,10vh,94px);padding:6px 5px}
+h2{line-height:1.2;font-size:clamp(16px,1.57vw,22px);text-wrap:balance}
+small{margin-top:3px;line-height:1.25}
+@media(max-width:850px) and (orientation:portrait),(max-width:640px){
+main{width:93%;max-height:1140px;gap:clamp(10px,2.3vh,24px);padding:1.8vh 0 1.4vh}
+section{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,1fr);gap:clamp(10px,2vh,20px) 3vw}
+h1{font-size:min(10vw,5.6vh,52px)}
+a{border-radius:18px;box-shadow:0 3px}
+aside{top:6px;right:6px;width:21px;height:21px}aside svg{width:12px}
+h2{font-size:clamp(14px,4vw,19px)}
+small{font-size:clamp(11px,3vw,14px);text-wrap:balance}
+div{min-height:max(9vh,calc(2.4 * clamp(14px,4vw,19px) + 1.25 * clamp(11px,3vw,14px) + 14px));padding:4px}
+p{font-size:clamp(12px,3.6vw,16px)}footer{font-size:12px}
+}
+@media(max-height:600px) and (orientation:landscape){
+main{width:94%;gap:2.5vh;padding:1vh 0}
+header{display:flex;align-items:center;justify-content:center;gap:18px}h1{font-size:7vh}p{font-size:12px}
+section{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:3vh 2vw}
+div{min-height:13vh;padding:3px}h2{font-size:clamp(13px,1.85vw,17px)}small{font-size:11px;margin-top:1px}
+aside{width:20px;height:20px;top:5px;right:6px}aside svg{width:11px}footer{font-size:10px}
+}
+@media(max-height:520px) and (orientation:portrait),(max-height:360px) and (orientation:landscape){p,footer{display:none}main{grid-template-rows:auto 1fr;gap:8px;padding:4px 0 8px}div{min-height:0}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <g id="face" stroke="none" fill="#30291f"><ellipse cx="-15" rx="3" ry="4.8"/><ellipse cx="15" rx="3" ry="4.8"/><path d="M-5 3Q0 11 5 3" stroke="#30291f" stroke-width="2.6" fill="none"/><g fill="#ff9685"><ellipse cx="-23" cy="7" rx="6" ry="3.5"/><ellipse cx="23" cy="7" rx="6" ry="3.5"/></g></g>
